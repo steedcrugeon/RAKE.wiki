@@ -6,6 +6,6 @@ Regolith Augmenting Konstruction Equipment (RAKE) is the acronym given to the 'P
 
 ## The basic premise of GoingUnderground
 
-Got to other planet (or moon), deploy a RAKE module, occupy the module with a Kerbal, conduct Science, Profit?
+Go to other planet (or moon), deploy a RAKE module, occupy the module with a Kerbal, conduct Science, Profit?
 
 
